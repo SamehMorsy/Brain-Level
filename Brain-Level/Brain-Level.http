@@ -1,0 +1,6 @@
+@Brain_Level_HostAddress = http://localhost:5102
+
+GET {{Brain_Level_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

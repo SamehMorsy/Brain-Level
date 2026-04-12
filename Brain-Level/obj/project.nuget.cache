@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "dvuFCzPEMk8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sameh\\source\\repos\\Brain-Level\\Brain-Level\\Brain-Level-BackEnd.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sameh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\sameh\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
