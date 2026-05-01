@@ -1,8 +1,0 @@
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\bin\Debug\BrainLevel.exe.config
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\bin\Debug\BrainLevel.exe
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\bin\Debug\BrainLevel.pdb
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\obj\Debug\BrainLevel.csproj.AssemblyReference.cache
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\obj\Debug\BrainLevel.csproj.CoreCompileInputs.cache
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\obj\Debug\BrainLevel.exe
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\obj\Debug\BrainLevel.pdb
-C:\Users\Hp3\source\repos\BrainLevel\BrainLevel\obj\Debug\BrainLevel.exe.config
