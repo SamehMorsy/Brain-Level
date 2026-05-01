@@ -1,0 +1,31 @@
+<svg width="198" height="198" viewBox="0 0 198 198" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_1022_1066)">
+<circle cx="98.8778" cy="87.891" r="54.932" fill="#29B9E7"/>
+</g>
+<g filter="url(#filter1_d_1022_1066)">
+<path d="M66.0718 58.959H132.581" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73.0728 58.959V94.405C73.0728 101.91 74.58 104.361 81.5702 108.222L92.1223 114.051C95.6321 115.99 97.3871 116.959 99.3262 116.959C101.265 116.959 103.02 115.99 106.53 114.051L117.082 108.222C124.072 104.361 125.58 101.91 125.58 94.405V58.959" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101.442 75.0855L103.598 79.0881C103.892 79.6453 104.676 80.1798 105.338 80.2821L109.246 80.8848C111.745 81.2714 112.333 82.9544 110.532 84.6146L107.494 87.4346C106.979 87.9122 106.698 88.8333 106.857 89.4928L107.727 92.9838C108.413 95.747 106.832 96.8159 104.199 95.3718L100.536 93.359C99.8742 92.9952 98.7839 92.9952 98.1101 93.359L94.4473 95.3718C91.8258 96.8159 90.2332 95.7356 90.9192 92.9838L91.789 89.4928C91.9483 88.8333 91.6665 87.9122 91.152 87.4346L88.1139 84.6146C86.3254 82.9544 86.9011 81.2714 89.4002 80.8848L93.308 80.2821C93.9573 80.1798 94.7413 79.6453 95.0353 79.0881L97.1914 75.0855C98.3674 72.9136 100.278 72.9136 101.442 75.0855Z" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_1022_1066" x="0.000221252" y="-0.000200272" width="197.755" height="197.755" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="10.9864"/>
+<feGaussianBlur stdDeviation="21.9728"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.212 0 0 0 0 0.238778 0 0 0 0 0.533333 0 0 0 0.06 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1022_1066"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1022_1066" result="shape"/>
+</filter>
+<filter id="filter1_d_1022_1066" x="59.0718" y="55.959" width="80.5088" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1022_1066"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1022_1066" result="shape"/>
+</filter>
+</defs>
+</svg>
